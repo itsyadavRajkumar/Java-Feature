@@ -27,6 +27,7 @@ public class FindCircleNum {
                 }
             }
         }
+
         int res = 0;
         boolean[] vis = new boolean[V];
         for (int i = 0; i < V; i++) {
